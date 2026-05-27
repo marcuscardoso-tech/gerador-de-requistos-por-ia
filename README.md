@@ -15,7 +15,7 @@ A aplicacao permite que usuarios insiram uma descricao textual de seu projeto e 
 
 ## Funcionalidades
 
-- Interface intuitiva em portugues brasileiro
+- Interface intuitiva em PT-BR
 - Exemplos rapidos para inspiracao
 - Processamento visual com animacoes
 - Dashboard organizado com todas as secoes de documentacao
